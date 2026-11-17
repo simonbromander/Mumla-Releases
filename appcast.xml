@@ -7,6 +7,63 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Mumla</title>
         <item>
             <title>1.0.1</title>
+            <pubDate>Tue, 17 Nov 2026 09:31:46 +0100</pubDate>
+            <link>https://github.com/simonbromander/Mumla-Releases</link>
+            <sparkle:fullReleaseNotesLink>https://github.com/simonbromander/Mumla-Releases/releases/tag/macos-1.0.1-53</sparkle:fullReleaseNotesLink>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>53</sparkle:version>
+            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# Mumla for Mac 1.0.1 (53) - Meeting Start Recovery Beta
+
+## Improved
+
+- A disconnected or reconnected preferred microphone no longer leaves meeting
+  recording trying to use an old device identifier. Mumla resolves connected
+  microphones and uses the system default when the preferred one is absent.
+- Failed starts keep your title and recording choices available for retry,
+  instead of opening an empty interrupted meeting. Any partial audio or
+  recovery files are retained; only a provably empty failed attempt is removed.
+- Microphone and computer-audio startup errors identify the failing input and
+  retain its error code, with a link to the relevant permission settings.
+- Recording setup focuses on the title, audio source, microphone and Start.
+  Session options are expandable; calendar detection and the speaker model
+  have a separate, themed Meeting preferences panel.
+- Cancelling a pending start prevents a late permission response from starting
+  recording. Returning to the library does not stop an active recording.
+
+System audio + microphone remains the default. App-only and microphone-only
+recording remain explicit choices; an unavailable app never silently switches
+to recording all computer audio. Existing recordings are not rewritten.
+
+## Install And Test
+
+Choose Check for Updates in the direct Mac app, or quit Mumla and replace it
+with the downloaded notarized app. Avoid running multiple Mumla copies at once.
+
+Open Meetings, choose New meeting, leave Record on System audio + microphone,
+and choose System default or a connected microphone. Headphones are not required
+to start recording, although they can reduce audio leaking into the microphone.
+With everyone's consent, check that a short call records both sides and that
+Stop saves one meeting in the library. If starting fails, retain the error code,
+check the indicated permission, and retry without recreating the meeting.
+
+The Swift suite executes 381 tests with nine existing optional model/hardware
+skips and no failures. Both Mac app targets and the UI-test target compile.
+Isolated synthetic UI checks cover Classic/Native, light/dark, source and
+microphone selection, an immediate failure, retry, pause/resume and stop.
+Automated Mac click tests could not initialize local UI Automation.
+
+The exact reported Slack error and real-call hardware acceptance remain
+unverified. These fixes address reproduced startup and recovery defects, not
+a guarantee for every audio device or Slack configuration. Privacy traffic
+auditing and updater installation/relaunch remain target-Mac acceptance checks.
+This is not a new iOS or sandboxed Mac TestFlight build.
+]]></description>
+            <enclosure url="https://github.com/simonbromander/Mumla-Releases/releases/download/macos-1.0.1-53/Mumla-1.0.1-53.zip" length="38183369" type="application/octet-stream" sparkle:edSignature="Gby1DGAjvF12zjQeaSFKJqELolcJcuiR/l63NADd4+Cz62r1bXVaLOjBuLsgqTiETg1KtiSbdUORIfgSPhgmAA=="/>
+        </item>
+        <item>
+            <title>1.0.1</title>
             <pubDate>Fri, 13 Nov 2026 12:15:38 +0100</pubDate>
             <link>https://github.com/simonbromander/Mumla-Releases</link>
             <sparkle:fullReleaseNotesLink>https://github.com/simonbromander/Mumla-Releases/releases/tag/macos-1.0.1-52</sparkle:fullReleaseNotesLink>
@@ -109,59 +166,9 @@ participants' consent. This is not a new iOS or sandboxed Mac TestFlight build.
 ]]></description>
             <enclosure url="https://github.com/simonbromander/Mumla-Releases/releases/download/macos-1.0.1-51/Mumla-1.0.1-51.zip" length="38134569" type="application/octet-stream" sparkle:edSignature="j7BtFxYmPpVXV8sfhRStnhOdvqxI7Z+itmN4CzacvgqaWH8Vb3aOF1OWoNpc4R7fNKghHESCj/UXDrhBFIHdCQ=="/>
         </item>
-        <item>
-            <title>1.0.1</title>
-            <pubDate>Fri, 13 Nov 2026 07:53:15 +0100</pubDate>
-            <link>https://github.com/simonbromander/Mumla-Releases</link>
-            <sparkle:fullReleaseNotesLink>https://github.com/simonbromander/Mumla-Releases/releases/tag/macos-1.0.1-50</sparkle:fullReleaseNotesLink>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>50</sparkle:version>
-            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[# Mumla for Mac 1.0.1 (50) - Classic and Native Styles Beta
-
-## Changed
-
-- Choose Classic or Native in Settings, independently of System, Light or Dark
-  appearance. Existing installations keep Classic by default.
-- Native uses a Mac sidebar, system typography and platform controls. Supported
-  systems use glass materials, with material fallbacks on older macOS versions.
-- The recording overlay, meeting views, settings and shared dialogs follow the
-  selected style. Switching back restores Classic's recorder and title bar.
-- Style changes do not restart recording services, clear history, change audio
-  permissions or alter transcription and text-formatting preferences.
-- Pressing the DJI mic button while an app update is being installed is now a
-  no-op, including when Secure Input is enabled. Secure Input remains protected.
-
-Existing live meetings, speaker correction, dictation and paste behavior remain.
-This release adds no cloud provider or new data-sharing feature. Models continue
-to run locally. The style preference stays on this device.
-
-## Install And Test
-
-Choose Check for Updates in the direct Mac app, or quit Mumla and replace it
-with the downloaded notarized app. History, dictionary, settings and downloaded
-models are preserved. Avoid running multiple copies of Mumla simultaneously.
-
-In Settings, switch between Classic and Native, then try System, Light and Dark.
-Check the recorder, compact overlay, meetings, history and settings. Confirm that
-the style persists after relaunch and that recordings and model preferences stay
-unchanged. Meetings still require Apple silicon and macOS 14.2 or later, and
-participants' consent.
-
-The local Swift suite passes 359 tests with nine optional model/hardware skips.
-Release-helper tests pass (35 tests, 84 assertions). Mac app and UI-test targets
-compile; isolated test-app inspection covered both styles and compact layouts.
-Automated Mac UI execution is not verified because UI Automation access was not
-granted. Physical audio capture, paste permissions/routing, older-OS materials,
-traffic auditing and live updater replacement still need target-Mac acceptance.
-This remains an experimental prerelease, not a quality guarantee for real calls.
-]]></description>
-            <enclosure url="https://github.com/simonbromander/Mumla-Releases/releases/download/macos-1.0.1-50/Mumla-1.0.1-50.zip" length="38064691" type="application/octet-stream" sparkle:edSignature="eOOJe7fZHFdMiiGWVQfIwcI/bSbdLBaTMoeRZO4RPNI6ZcT9QBjjB2vFg7nuL9ACLOt5IlSQWel3b7IqUdXqDg=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: uyDs8jRbHGmMOmfKaN9N2WubgflJg2Gvv91vFziMGkhDeZWTTf34Hge1DsgeefkGi3sV/cEM+NeiNWq8WpPvDg==
-length: 10154
+edSignature: C0vrDsB2aIFKWvA600myVPIjytbtPViyv4PyBGOJMoHC9Qr+7Gfv3i6wN3dFc/8oscvmetF9UIdlfRlpOMPuBQ==
+length: 10580
 -->

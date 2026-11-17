@@ -45,6 +45,13 @@ the document and always include every passage, even while viewing filtered
 results. Compact windows use All meetings to return, while wide windows retain
 the list beside the transcript. Browsing does not stop an active recording.
 
+From build 53, meeting setup includes an inline microphone picker and separate
+Meeting preferences. Disconnected preferred microphones use the system default;
+failed starts keep the recording choices available for retry instead of opening
+an empty meeting. Partial recordings are retained. Headphones are not required
+to start recording. The exact reported Slack startup error and real-call
+acceptance remain unverified.
+
 **Beta status:** actual hotkey and cross-app paste acceptance depends on the
 target Mac and its permissions. Downloads and signatures have been verified;
 live update installation/relaunch and populated-data preservation still need
