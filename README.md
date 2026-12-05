@@ -52,6 +52,12 @@ an empty meeting. Partial recordings are retained. Headphones are not required
 to start recording. The exact reported Slack startup error and real-call
 acceptance remain unverified.
 
+From build 54, Settings include a middle mouse button dictation trigger and
+Instant Mic (AirPods). Instant Mic is off by default; with it off, Mumla
+behaves as in build 53. With it on, supported AirPods switch to Stereo HFP
+while recording and the microphone stays warm. Stereo HFP has not been tested
+with real AirPods before this beta.
+
 **Beta status:** actual hotkey and cross-app paste acceptance depends on the
 target Mac and its permissions. Downloads and signatures have been verified;
 live update installation/relaunch and populated-data preservation still need
