@@ -65,6 +65,12 @@ started card on the Dictate screen guides new users through the model,
 microphone, dictation key and Accessibility. A full spoken dictation into
 another app was not checked for this build.
 
+Build 56 adds dictation modes (Original, Clean, List, Message and Email),
+chosen in the recorder pill and remembered per app. Command Mode edits
+selected text: hold Shift and the dictation key and say the change. Build 56
+also fixes paste on Macs where the system-wide Accessibility lookup fails, and
+finds text fields in Electron apps such as Slack. All text stays on the Mac.
+
 **Beta status:** actual hotkey and cross-app paste acceptance depends on the
 target Mac and its permissions. Downloads and signatures have been verified;
 live update installation/relaunch and populated-data preservation still need

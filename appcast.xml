@@ -7,6 +7,72 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Mumla</title>
         <item>
             <title>1.0.1</title>
+            <pubDate>Wed, 09 Dec 2026 09:32:22 +0100</pubDate>
+            <link>https://github.com/simonbromander/Mumla-Releases</link>
+            <sparkle:fullReleaseNotesLink>https://github.com/simonbromander/Mumla-Releases/releases/tag/macos-1.0.1-56</sparkle:fullReleaseNotesLink>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>56</sparkle:version>
+            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# Mumla for Mac 1.0.1 (56) - Dictation Modes And Command Mode Beta
+
+## New
+
+- Dictation modes. Choose how Mumla writes your dictation: Original, Clean
+  ("Ren"), List ("Lista"), Message ("Meddelande") or Email ("E-post"). The
+  recorder pill shows the 5 modes while you record. Click one to change the
+  mode of this dictation.
+- Automatic mode per app. Mumla remembers the mode you pick for each app, for
+  example Message in Slack and Email in Mail. Settings lists these apps under
+  "Lägen per app", where you can change or remove each one.
+- Message and Email rewrite the text with the local text model. They remove
+  filler words and shape the text as a chat message or an email body. A check
+  keeps numbers, dates, links, names and negations such as "inte" and "not".
+  If the rewrite fails the check, Mumla pastes your original words. History
+  always keeps the original.
+- Command Mode. Select text in any app, hold Shift and the dictation key, and
+  say how to change the text, for example "gör det kortare" or "translate to
+  English". Release the keys. The local text model edits the selection, and
+  the paste replaces it. History keeps the original selection, and Cmd+Z in the
+  app undoes the paste.
+
+## Fixed
+
+- Paste works again on Macs where the system-wide Accessibility lookup fails.
+  Before this fix, Mumla found no text field on such a Mac and copied every
+  dictation to the clipboard instead of pasting it. Now Mumla asks the app in
+  front directly.
+- Mumla now finds text fields in Slack, Claude, Teams, Notion and other
+  Electron apps. It asks each app to build its Accessibility tree when the app
+  comes to the front.
+
+## Changed
+
+- The "Formatera före inklistring" switch is replaced by "Standardläge". If the
+  switch was on, the default mode is Clean. If it was off, the default mode is
+  Original.
+
+## Install And Test
+
+Choose Check for Updates in the direct Mac app, or quit Mumla and replace it
+with the downloaded notarized app. Do not run more than one Mumla at a time.
+
+1. Hold the dictation key in a text field, speak, and release the key. The text
+   is pasted.
+2. Hold the dictation key in Slack and click "Meddelande" in the pill. Speak
+   and release. The text is pasted as a short message.
+3. Select a sentence, hold Shift and the dictation key, and say "gör det mer
+   formellt". Release. The sentence is replaced.
+
+All text processing stays on your Mac. The Swift suite runs 480 tests: 468
+pass, 12 optional model or hardware tests skip, and 0 fail. The real local
+text model passed 6 of 6 rewrite cases and 6 of 6 Command Mode cases. On the
+release Mac, the owner checked paste and Command Mode by hand.
+]]></description>
+            <enclosure url="https://github.com/simonbromander/Mumla-Releases/releases/download/macos-1.0.1-56/Mumla-1.0.1-56.zip" length="38411559" type="application/octet-stream" sparkle:edSignature="nboi0fbQSrZyaQXECjL95Srf275VdDN+GuDWlE2VaoZ1S8GCzkdBLtvWr+4Cu1+x4iVAzDIEMcudRZ/pT4vgAg=="/>
+        </item>
+        <item>
+            <title>1.0.1</title>
             <pubDate>Wed, 09 Dec 2026 07:29:01 +0100</pubDate>
             <link>https://github.com/simonbromander/Mumla-Releases</link>
             <sparkle:fullReleaseNotesLink>https://github.com/simonbromander/Mumla-Releases/releases/tag/macos-1.0.1-55</sparkle:fullReleaseNotesLink>
@@ -133,66 +199,9 @@ acceptance check. This is not a new iOS or sandboxed Mac TestFlight build.
 ]]></description>
             <enclosure url="https://github.com/simonbromander/Mumla-Releases/releases/download/macos-1.0.1-54/Mumla-1.0.1-54.zip" length="38259191" type="application/octet-stream" sparkle:edSignature="2ItuhtKjx78haO2bBBVAqR+Fe4t4M23ZUmZkBHH031VtYIrESkRwihvw/jL05CoqJwEEVLUmRfjk0K93KDH0AA=="/>
         </item>
-        <item>
-            <title>1.0.1</title>
-            <pubDate>Tue, 17 Nov 2026 09:31:46 +0100</pubDate>
-            <link>https://github.com/simonbromander/Mumla-Releases</link>
-            <sparkle:fullReleaseNotesLink>https://github.com/simonbromander/Mumla-Releases/releases/tag/macos-1.0.1-53</sparkle:fullReleaseNotesLink>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>53</sparkle:version>
-            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[# Mumla for Mac 1.0.1 (53) - Meeting Start Recovery Beta
-
-## Improved
-
-- A disconnected or reconnected preferred microphone no longer leaves meeting
-  recording trying to use an old device identifier. Mumla resolves connected
-  microphones and uses the system default when the preferred one is absent.
-- Failed starts keep your title and recording choices available for retry,
-  instead of opening an empty interrupted meeting. Any partial audio or
-  recovery files are retained; only a provably empty failed attempt is removed.
-- Microphone and computer-audio startup errors identify the failing input and
-  retain its error code, with a link to the relevant permission settings.
-- Recording setup focuses on the title, audio source, microphone and Start.
-  Session options are expandable; calendar detection and the speaker model
-  have a separate, themed Meeting preferences panel.
-- Cancelling a pending start prevents a late permission response from starting
-  recording. Returning to the library does not stop an active recording.
-
-System audio + microphone remains the default. App-only and microphone-only
-recording remain explicit choices; an unavailable app never silently switches
-to recording all computer audio. Existing recordings are not rewritten.
-
-## Install And Test
-
-Choose Check for Updates in the direct Mac app, or quit Mumla and replace it
-with the downloaded notarized app. Avoid running multiple Mumla copies at once.
-
-Open Meetings, choose New meeting, leave Record on System audio + microphone,
-and choose System default or a connected microphone. Headphones are not required
-to start recording, although they can reduce audio leaking into the microphone.
-With everyone's consent, check that a short call records both sides and that
-Stop saves one meeting in the library. If starting fails, retain the error code,
-check the indicated permission, and retry without recreating the meeting.
-
-The Swift suite executes 381 tests with nine existing optional model/hardware
-skips and no failures. Both Mac app targets and the UI-test target compile.
-Isolated synthetic UI checks cover Classic/Native, light/dark, source and
-microphone selection, an immediate failure, retry, pause/resume and stop.
-Automated Mac click tests could not initialize local UI Automation.
-
-The exact reported Slack error and real-call hardware acceptance remain
-unverified. These fixes address reproduced startup and recovery defects, not
-a guarantee for every audio device or Slack configuration. Privacy traffic
-auditing and updater installation/relaunch remain target-Mac acceptance checks.
-This is not a new iOS or sandboxed Mac TestFlight build.
-]]></description>
-            <enclosure url="https://github.com/simonbromander/Mumla-Releases/releases/download/macos-1.0.1-53/Mumla-1.0.1-53.zip" length="38183369" type="application/octet-stream" sparkle:edSignature="Gby1DGAjvF12zjQeaSFKJqELolcJcuiR/l63NADd4+Cz62r1bXVaLOjBuLsgqTiETg1KtiSbdUORIfgSPhgmAA=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: PodjxscYLg7JSmduTqxKajJj3CtRwVHo1Hae8/aeZh1FNaWsc0HKfVJp1fq5PnHY9O5UBGNeulv9Hr5BI81lDA==
-length: 11685
+edSignature: JY+T0xcnupXzIkrDO0ZIrQTdZzCcN26akID7uTRrqCWH9qP+Mw7NdZcAw7tFzsag03rD6dw+f0EOUPVAYguYCw==
+length: 11695
 -->
