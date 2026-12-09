@@ -58,6 +58,13 @@ behaves as in build 53. With it on, supported AirPods switch to Stereo HFP
 while recording and the microphone stays warm. Stereo HFP has not been tested
 with real AirPods before this beta.
 
+From build 55, the Instant Mic setting is replaced by high-quality AirPods
+sound from Airband. It keeps AirPods in 48 kHz stereo while the microphone is
+open, and it is off by default. The microphone starts on key press. A Get
+started card on the Dictate screen guides new users through the model,
+microphone, dictation key and Accessibility. A full spoken dictation into
+another app was not checked for this build.
+
 **Beta status:** actual hotkey and cross-app paste acceptance depends on the
 target Mac and its permissions. Downloads and signatures have been verified;
 live update installation/relaunch and populated-data preservation still need
